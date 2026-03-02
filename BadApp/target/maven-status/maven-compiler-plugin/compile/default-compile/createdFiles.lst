@@ -1,0 +1,14 @@
+BadApp\BadApp\App.class
+com\app\org\BadSingleton.class
+com\app\org\DB.class
+com\app\org\DeepD.class
+com\app\org\InsecureTrustAllManager.class
+com\app\org\DeepA.class
+com\app\org\BadRunnable.class
+com\app\org\WeirdEquals.class
+com\app\org\DeepB.class
+com\app\org\DeepC.class
+com\app\org\BadApp.class
+com\app\org\DTO.class
+com\app\org\Util.class
+com\app\org\LeakyResource.class
